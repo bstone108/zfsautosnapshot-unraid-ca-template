@@ -1,0 +1,6 @@
+<CommunityApplications>
+  <Profile>ZFS Auto Snapshot for Unraid: plain-English ZFS snapshot scheduling, retention cleanup, low-space protection, ZFS Send replication, and dataset tools. Support: https://forums.unraid.net/topic/197348-plugin-zfs-auto-snapshot/</Profile>
+  <Icon>https://raw.githubusercontent.com/bstone108/zfsautosnapshot-unraid/main/dist/zfs-autosnapshot.png</Icon>
+  <WebPage>https://github.com/bstone108/zfsautosnapshot-unraid</WebPage>
+  <Forum>https://forums.unraid.net/topic/197348-plugin-zfs-auto-snapshot/</Forum>
+</CommunityApplications>
